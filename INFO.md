@@ -7,3 +7,4 @@ second line
 
 git add -p is useful
 
+quick update
